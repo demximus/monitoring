@@ -1,0 +1,41 @@
+[
+    {
+        "id": "bemining",
+        "url": "https:\/\/bemining.ru",
+        "name": "BEMINING",
+        "status": "up",
+        "last_check": "19:09:08 14.03.2026",
+        "last_code": 200,
+        "response_time": 309,
+        "favicon": "favicons\/a7d8e3232fc15ec5fa439f5d9791feb4.png"
+    },
+    {
+        "id": "69b57a192c078",
+        "url": "https:\/\/m-serviceco.com",
+        "name": "M-Service Food",
+        "status": "up",
+        "last_check": "19:09:08 14.03.2026",
+        "last_code": 200,
+        "response_time": 126,
+        "favicon": "favicons\/b225d6d020311f66d512cbdd702a0ae4.png"
+    },
+    {
+        "id": "69b57fa4f2444",
+        "url": "https:\/\/artmolodezh.ru",
+        "name": "\u0410\u0420\u0422\u041c\u041e\u041b\u041e\u0414\u0401\u0416\u042c",
+        "status": "up",
+        "last_check": "19:09:08 14.03.2026",
+        "last_code": 200,
+        "response_time": 202,
+        "favicon": "favicons\/21bd082f257868e72b722bb27a429b7e.png"
+    },
+    {
+        "id": "69b5881e9a260",
+        "url": "https:\/\/bchance.ru",
+        "name": "bchance",
+        "status": "down",
+        "last_check": "19:09:08 14.03.2026",
+        "last_code": 0,
+        "response_time": 1
+    }
+]
